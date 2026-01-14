@@ -1,0 +1,7 @@
+{
+  "host": "vpn.suaempresa.com",
+  "port": "443",
+  "username": "seu.usuario",
+  "password": "",
+  "save_password": false
+}

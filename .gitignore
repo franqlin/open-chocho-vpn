@@ -1,0 +1,44 @@
+# FortiVPN Manager
+
+# Arquivos de configuração e logs
+*.log
+debug.log
+
+# Arquivo de configuração com credenciais
+fortivpn_manager.json
+config.json
+
+# Arquivos temporários
+*.tmp
+*.temp
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Ambientes virtuais
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Credenciais específicas do usuário
+user_config.json
+credentials.json
